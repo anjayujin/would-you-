@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Our World 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WELCOME -->
+<section id="welcome" class="section active">
+  <div class="card">
+    <h1>Welcome, sayang</h1>
+    <p>No special place needed, as long as you’re there.</p>
+  </div>
+</section>
+
+<!-- QUESTION -->
+<section id="question" class="section">
+  <div class="card">
+    <h2>Apakah kamu orang yang Ryuken sayang?</h2>
+    <div class="btn-group">
+      <button id="yesBtn">Iya</button>
+      <button id="noBtn">Tidak</button>
+    </div>
+  </div>
+</section>
+
+<!-- PASSWORD -->
+<section id="password" class="section">
+  <div class="card">
+    <h2>Masukin password dulu, sayang</h2>
+    <input type="password" id="passInput" placeholder="clue: panggilan kesukaan aku">
+    <button id="passBtn">Masuk</button>
+    <p id="passError"></p>
+  </div>
+</section>
+
+<!-- HOME -->
+<section id="home" class="section">
+  <header>
+    <h1>Here we are..</h1>
+    <span class="divider"></span>
+    <p>Not good at making words hehe</p>
+  </header>
+
+  <div class="letter-buttons">
+    <button onclick="openLetter(1)">Letter 1</button>
+    <button onclick="openLetter(2)">Letter 2</button>
+  </div>
+
+  <div id="letterContent" class="letter hidden">
+    <h3 id="letterTitle"></h3>
+    <p id="letterText"></p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
